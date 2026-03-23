@@ -1,0 +1,7 @@
+{
+  "profilerWarnMs": 800.0,
+  "profilerCritMs": 2000.0,
+  "showDllEntries": true,
+  "showEspEntries": true,
+  "autoExport": true
+}
